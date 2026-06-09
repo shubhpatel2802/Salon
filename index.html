@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Anantaa Salon | Premium Dark Luxe | Indian Elegance</title>
+  <!-- Google Fonts + Font Awesome -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #0a0a0a;
+      color: #ece5df;
+      scroll-behavior: smooth;
+      line-height: 1.5;
+    }
+
+    h1, h2, h3, .logo, .nav-links a, .hero-title, .section-title, .signature-font {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 600;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 32px;
+    }
+
+    /* Header - Dark Premium */
+    header {
+      background: rgba(10, 10, 10, 0.92);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 4px 30px rgba(0,0,0,0.3);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 0;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: -0.3px;
+      background: linear-gradient(135deg, #e4c580 0%, #c9a43b 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .logo span {
+      background: linear-gradient(135deg, #d4af6a, #b88b2c);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      font-weight: 500;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      font-weight: 500;
+      color: #e2d9d1;
+      transition: 0.3s;
+      font-size: 1rem;
+      letter-spacing: 0.5px;
+    }
+
+    .nav-links a:hover, .nav-links a.active {
+      color: #e4c580;
+      text-shadow: 0 0 5px rgba(228, 197, 128, 0.3);
+    }
+
+    .btn-book {
+      background: linear-gradient(95deg, #c9a03d, #b27a2a);
+      color: #0a0a0a !important;
+      padding: 9px 28px;
+      border-radius: 40px;
+      transition: all 0.3s ease;
+      box-shadow: 0 0 12px rgba(201, 160, 61, 0.4);
+      font-weight: 700 !important;
+    }
+
+    .btn-book:hover {
+      background: linear-gradient(95deg, #dbb35c, #c4912e);
+      transform: scale(1.02);
+      box-shadow: 0 0 18px rgba(201, 160, 61, 0.6);
+      color: #000 !important;
+    }
+
+    /* Hero - Dark Opulent */
+    .hero {
+      background: radial-gradient(circle at 10% 30%, #161010 0%, #050302 100%);
+      padding: 70px 0 90px;
+      border-bottom: 1px solid rgba(212, 175, 55, 0.25);
+      position: relative;
+    }
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" opacity="0.03"><path fill="none" d="M0 0h800v800H0z"/><path fill="%23d4af37" d="M400 100L550 300 400 500 250 300z"/><circle cx="400" cy="400" r="80"/></svg>');
+      background-repeat: repeat;
+      pointer-events: none;
+    }
+
+    .hero-grid {
+      display: flex;
+      align-items: center;
+      gap: 3rem;
+      flex-wrap: wrap;
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-content {
+      flex: 1;
+    }
+
+    .hero-title {
+      font-size: 4rem;
+      font-weight: 700;
+      line-height: 1.2;
+      background: linear-gradient(115deg, #f3e3bc 0%, #d8b256 70%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      margin-bottom: 20px;
+    }
+
+    .hero-desc {
+      font-size: 1.05rem;
+      color: #cdc2b5;
+      margin: 20px 0 30px;
+      max-width: 520px;
+      opacity: 0.9;
+    }
+
+    .btn-primary {
+      background: linear-gradient(95deg, #c9a03d, #b27a2a);
+      border: none;
+      padding: 12px 38px;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 1rem;
+      color: #0a0a0a;
+      cursor: pointer;
+      transition: all 0.3s;
+      display: inline-block;
+      font-family: 'Inter', sans-serif;
+      box-shadow: 0 8px 18px rgba(0,0,0,0.4);
+      text-decoration: none;
+    }
+
+    .btn-primary:hover {
+      background: linear-gradient(95deg, #e0b861, #ca9a3a);
+      transform: translateY(-3px);
+      box-shadow: 0 12px 25px rgba(0,0,0,0.5);
+      color: black;
+    }
+
+    .hero-image {
+      flex: 1;
+      text-align: center;
+    }
+
+    .hero-image img {
+      max-width: 100%;
+      border-radius: 24px;
+      box-shadow: 0 25px 40px -12px rgba(0,0,0,0.7);
+      width: 100%;
+      object-fit: cover;
+      border: 1px solid rgba(212, 175, 55, 0.4);
+      transition: 0.4s;
+    }
+
+    /* Sections Dark Premium */
+    section {
+      padding: 80px 0;
+      background-color: #0a0a0a;
+      border-bottom: 1px solid #1f1b16;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 2.8rem;
+      font-weight: 700;
+      margin-bottom: 14px;
+      background: linear-gradient(135deg, #ecdca8, #c79e44);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .section-sub {
+      text-align: center;
+      color: #b8aa93;
+      max-width: 680px;
+      margin: 0 auto 52px;
+      font-size: 1rem;
+      font-weight: 400;
+    }
+
+    /* Services Cards Dark/Luxe */
+    .services-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 32px;
+      justify-content: center;
+    }
+
+    .service-card {
+      background: #12100e;
+      border-radius: 32px;
+      padding: 36px 28px;
+      text-align: center;
+      flex: 1 1 250px;
+      transition: all 0.3s ease;
+      border: 1px solid #2a241e;
+      box-shadow: 0 15px 25px -12px rgba(0,0,0,0.5);
+      backdrop-filter: blur(2px);
+    }
+
+    .service-card:hover {
+      transform: translateY(-8px);
+      border-color: #c9a03d;
+      box-shadow: 0 25px 35px -12px rgba(201, 160, 61, 0.2);
+    }
+
+    .service-card i {
+      font-size: 2.8rem;
+      color: #e4b75c;
+      margin-bottom: 22px;
+    }
+
+    .service-card h3 {
+      font-size: 1.6rem;
+      font-weight: 600;
+      margin-bottom: 12px;
+      color: #f2e5d4;
+    }
+
+    .service-card p {
+      color: #aa9c89;
+      margin-bottom: 22px;
+      font-size: 0.9rem;
+    }
+
+    .price {
+      font-weight: 700;
+      color: #e4b75c;
+      font-size: 1.25rem;
+      letter-spacing: 0.5px;
+    }
+
+    .bridal-highlight {
+      background: rgba(201, 160, 61, 0.15);
+      border-radius: 30px;
+      padding: 6px 16px;
+      display: inline-block;
+      font-size: 0.7rem;
+      font-weight: 700;
+      margin-bottom: 14px;
+      color: #e4c580;
+      border: 0.5px solid #c9a03d;
+    }
+
+    /* Gallery */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+    }
+
+    .gallery-item {
+      overflow: hidden;
+      border-radius: 28px;
+      transition: 0.4s;
+      border: 1px solid #2f2822;
+      box-shadow: 0 15px 20px -10px black;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 280px;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.5s ease;
+      filter: brightness(0.85);
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.05);
+      filter: brightness(1);
+    }
+
+    /* About Section - Image Top Layout (Image prominent above text) */
+    .about-wrapper {
+      display: flex;
+      flex-direction: column;
+      gap: 48px;
+    }
+    
+    .about-top-image {
+      width: 100%;
+      border-radius: 36px;
+      overflow: hidden;
+      border: 1px solid #c9a03d60;
+      box-shadow: 0 20px 30px -12px rgba(0,0,0,0.6);
+      transition: 0.3s;
+    }
+    
+    .about-top-image img {
+      width: 100%;
+      height: auto;
+      max-height: 500px;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.5s ease;
+    }
+    
+    .about-top-image:hover img {
+      transform: scale(1.02);
+    }
+    
+    .about-content-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 48px;
+      align-items: center;
+    }
+    
+    .about-text-block {
+      flex: 1.2;
+    }
+    
+    .about-text-block h3 {
+      font-size: 2rem;
+      font-weight: 600;
+      margin-bottom: 20px;
+      color: #ecdca8;
+    }
+    
+    .about-text-block p {
+      margin-bottom: 20px;
+      color: #cbc1b2;
+      line-height: 1.6;
+    }
+    
+    .signature {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 1.3rem;
+      color: #e4b75c;
+      border-left: 3px solid #e4b75c;
+      padding-left: 18px;
+      margin-top: 20px;
+    }
+    
+    .about-accent-img {
+      flex: 0.8;
+      border-radius: 32px;
+      overflow: hidden;
+      border: 1px solid rgba(201, 160, 61, 0.4);
+    }
+    
+    .about-accent-img img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 32px;
+    }
+
+    /* Testimonials */
+    .testimonial-slider {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 32px;
+      justify-content: center;
+    }
+
+    .testimonial {
+      background: #12100e;
+      border-radius: 32px;
+      padding: 32px 28px;
+      flex: 1 1 300px;
+      border: 1px solid #2a241e;
+      transition: 0.2s;
+    }
+
+    .stars {
+      color: #e4b75c;
+      margin-bottom: 18px;
+      letter-spacing: 3px;
+    }
+
+    .testimonial p {
+      font-size: 0.95rem;
+      margin-bottom: 20px;
+      line-height: 1.5;
+      color: #dbcfc1;
+    }
+
+    .client-name {
+      font-weight: 700;
+      margin-top: 8px;
+      color: #e1ca9b;
+    }
+
+    /* WhatsApp Booking Premium Dark */
+    .booking-section {
+      background: #0d0b09;
+      border-radius: 56px;
+      margin: 30px 0 20px;
+      border: 1px solid #2a241e;
+    }
+
+    .booking-card {
+      background: #0f0d0b;
+      border-radius: 48px;
+      padding: 48px 40px;
+      text-align: center;
+      max-width: 960px;
+      margin: 0 auto;
+      box-shadow: 0 25px 40px -12px rgba(0,0,0,0.6);
+      border: 1px solid rgba(201, 160, 61, 0.3);
+    }
+
+    .booking-card h2 {
+      font-size: 2.3rem;
+      margin-bottom: 12px;
+      color: #ecdca8;
+    }
+
+    .form-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin: 32px 0 20px;
+      justify-content: center;
+    }
+
+    .form-group input, .form-group select {
+      flex: 1 1 200px;
+      padding: 14px 22px;
+      border-radius: 60px;
+      border: 1px solid #3e352b;
+      background: #1c1814;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.9rem;
+      outline: none;
+      transition: 0.2s;
+      color: #f0e3d6;
+    }
+
+    .form-group input:focus, .form-group select:focus {
+      border-color: #e4b75c;
+      box-shadow: 0 0 0 2px rgba(228, 183, 92, 0.3);
+      background: #211c17;
+    }
+
+    .btn-whatsapp-book {
+      background: linear-gradient(95deg, #25D366, #128C7E);
+      color: white;
+      border: none;
+      padding: 14px 44px;
+      border-radius: 60px;
+      font-weight: 700;
+      font-size: 1.1rem;
+      cursor: pointer;
+      transition: 0.25s;
+      margin-top: 8px;
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      font-family: 'Inter', sans-serif;
+      box-shadow: 0 8px 18px rgba(0,0,0,0.5);
+    }
+
+    .btn-whatsapp-book:hover {
+      background: linear-gradient(95deg, #31d473, #1aa18f);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 25px rgba(37, 211, 102, 0.3);
+    }
+
+    .wa-note {
+      background: rgba(228, 183, 92, 0.1);
+      padding: 12px 20px;
+      border-radius: 60px;
+      margin-top: 28px;
+      display: inline-block;
+      font-size: 0.8rem;
+      color: #ddc49b;
+      backdrop-filter: blur(4px);
+    }
+
+    /* Footer Dark */
+    footer {
+      background: #030201;
+      color: #bfb09e;
+      padding: 48px 0 24px;
+      border-radius: 48px 48px 0 0;
+      margin-top: 40px;
+      border-top: 1px solid #2f2822;
+    }
+
+    .footer-content {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 32px;
+    }
+
+    .footer-col h4 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.4rem;
+      margin-bottom: 20px;
+      color: #ecdca8;
+    }
+
+    .footer-col p, .footer-col a {
+      color: #b8a48b;
+      text-decoration: none;
+      line-height: 1.8;
+    }
+
+    .social-links a {
+      font-size: 1.4rem;
+      margin-right: 18px;
+      color: #c9ab7b;
+      transition: 0.2s;
+    }
+    .social-links a:hover {
+      color: #e4b75c;
+    }
+
+    .copyright {
+      text-align: center;
+      padding-top: 40px;
+      font-size: 0.8rem;
+      border-top: 1px solid #2f2822;
+      margin-top: 30px;
+      color: #8f806b;
+    }
+
+    /* WhatsApp Float Button Dark */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 28px;
+      right: 28px;
+      background: #25D366;
+      color: #0a0a0a;
+      border-radius: 50px;
+      padding: 14px 22px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.5);
+      z-index: 99;
+      text-decoration: none;
+      font-family: 'Inter', sans-serif;
+      transition: all 0.2s;
+      border: none;
+      font-size: 0.9rem;
+    }
+
+    .whatsapp-float i {
+      font-size: 1.5rem;
+    }
+
+    .whatsapp-float:hover {
+      background: #1da957;
+      transform: scale(1.02);
+      color: white;
+    }
+
+    @media (max-width: 768px) {
+      .navbar {
+        flex-direction: column;
+        gap: 14px;
+      }
+      .nav-links {
+        gap: 1.2rem;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+      .hero-title {
+        font-size: 2.8rem;
+      }
+      .section-title {
+        font-size: 2rem;
+      }
+      .container {
+        padding: 0 24px;
+      }
+      .booking-card {
+        padding: 32px 20px;
+      }
+      .about-content-grid {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="container">
+    <div class="navbar">
+      <div class="logo">Anantaa<span> Salon & Spa</span></div>
+      <ul class="nav-links">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#booking" class="btn-book">Book Now</a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- Hero Section Dark Premium -->
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <h1 class="hero-title">Timeless Indian Opulence & Dark Luxe Radiance</h1>
+        <p class="hero-desc">Bridal artistry, Ayurvedic secrets, and bespoke glamour in an intimate, mood-lit sanctuary.</p>
+        <a href="#booking" class="btn-primary">✨ Reserve via WhatsApp</a>
+      </div>
+      <div class="hero-image">
+        <img src="Images/Home.jpg" alt="Luxury Indian bridal makeup">
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services">
+    <div class="container">
+      <h2 class="section-title">Signature Luxe Treatments</h2>
+      <div class="section-sub">Premium Indian bridal & wellness experiences</div>
+      <div class="services-grid">
+        <div class="service-card">
+          <i class="fas fa-crown"></i>
+          <div class="bridal-highlight">❤️ Bridal Magnificence</div>
+          <h3>Bridal Makeover</h3>
+          <p>HD luxury makeup, traditional draping & heritage hairstyles.</p>
+          <div class="price">₹ 12,999+</div>
+        </div>
+        <div class="service-card">
+          <i class="fas fa-leaf"></i>
+          <h3>Gold Ayurvedic Facial</h3>
+          <p>24k gold & kumkumadi infusion, royal glow ritual.</p>
+          <div class="price">₹ 4,999</div>
+        </div>
+        <div class="service-card">
+          <i class="fas fa-paint-brush"></i>
+          <h3>Royal Henna Atelier</h3>
+          <p>Bridal mehendi with dark stain & organic essential oils.</p>
+          <div class="price">₹ 3,499+</div>
+        </div>
+        <div class="service-card">
+          <i class="fas fa-cut"></i>
+          <h3>Signature Hair Alchemy</h3>
+          <p>Balayage, hair botox & traditional champi massage.</p>
+          <div class="price">₹ 5,499</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery" style="background: #070504;">
+    <div class="container">
+      <h2 class="section-title">Gilded Moments</h2>
+      <div class="section-sub">Captured artistry from our atelier</div>
+      <div class="gallery-grid">
+        <div class="gallery-item"><img src="Images/Hair.jpg" alt="Bridal mehendi"></div>
+        <div class="gallery-item"><img src="Images/Men Hair.jpg" alt="Luxury bridal"></div>
+        <div class="gallery-item"><img src="Images/Men.jpg" alt="Hair ritual"></div>
+        <div class="gallery-item"><img src="Images/Home.jpg" alt="Henna artist"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Anantaa - Redesigned with Image at the Top -->
+  <section id="about">
+    <div class="container">
+      <h2 class="section-title">About Anantaa</h2>
+      <div class="section-sub">The story behind our dark luxe sanctuary</div>
+      
+      <div class="about-wrapper">
+        <!-- Top Prominent Image -->
+        <div class="about-top-image">
+          <img src="Images/about.jpg" alt="Anantaa Salon Premium Interior & Founder">
+        </div>
+        
+        <!-- Content split: text + secondary visual -->
+        <div class="about-content-grid">
+          <div class="about-text-block">
+            <h3>Heritage Reimagined in Dark Elegance</h3>
+            <p>Anantaa is where royal Indian traditions meet contemporary luxury. Founded by celebrated makeup artist Anjali Rao, our salon echoes the richness of old-world charm infused with modern precision. Every service is a curated ritual — from Ayurvedic gold facials to bespoke bridal storytelling that honors generations of beauty secrets.</p>
+            <p>Step into our intimate, dimly lit sanctuary of velvet, brass, and sandalwood. We cater to those who seek exclusivity, privacy, and soulful beauty. Every corner is designed to transport you into a realm of regal indulgence, where each guest receives undivided attention and tailor-made experiences.</p>
+            <p>With over a decade of artistry and a team of 25+ specialists, Anantaa has become the most coveted destination for modern brides and luxury seekers across India. We believe beauty is an emotion — and we sculpt it with passion, precision, and pure opulence.</p>
+            <p class="signature">— Anjali Rao, Creative Director & Founder</p>
+          </div>
+          <div class="about-accent-img">
+            <img src="Images/Men.jpg" alt="Signature ritual at Anantaa">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section style="background: #0d0b0a;">
+    <div class="container">
+      <h2 class="section-title">Experiences</h2>
+      <div class="section-sub">Our clients speak</div>
+      <div class="testimonial-slider">
+        <div class="testimonial">
+          <div class="stars">★★★★★</div>
+          <p>"The dark luxe ambiance is breathtaking! My bridal look was straight out of a royal saga. Anantaa exceeded all expectations."</p>
+          <div class="client-name">— Radhika M., Bride</div>
+        </div>
+        <div class="testimonial">
+          <div class="stars">★★★★★</div>
+          <p>"Best Ayurvedic facial I've ever had. The gold ritual left my skin luminous for weeks. Pure pampering in a moody elegant space."</p>
+          <div class="client-name">— Samira K.</div>
+        </div>
+        <div class="testimonial">
+          <div class="stars">★★★★★</div>
+          <p>"Henna detailing was intricate and the service world-class. The premium dark aesthetic of the salon makes you feel like royalty."</p>
+          <div class="client-name">— Naina S.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WhatsApp Booking Premium Section -->
+  <section id="booking" class="booking-section">
+    <div class="container">
+      <div class="booking-card">
+        <h2>📲 Secure your royal appointment</h2>
+        <p style="color:#cbbdab;">Chat with our concierge on WhatsApp — confirm in minutes.</p>
+        <form id="whatsappBookingForm">
+          <div class="form-group">
+            <input type="text" id="wa_name" placeholder="Full name" required>
+            <input type="tel" id="wa_phone" placeholder="Your WhatsApp number" required>
+            <select id="wa_service" required>
+              <option value="" disabled selected>— Select luxury service —</option>
+              <option value="Bridal Makeover (₹12,999+)">Bridal Makeover (₹12,999+)</option>
+              <option value="Gold Ayurvedic Facial (₹4,999)">Gold Ayurvedic Facial (₹4,999)</option>
+              <option value="Royal Henna (₹3,499+)">Royal Henna (₹3,499+)</option>
+              <option value="Signature Hair Alchemy (₹5,499)">Signature Hair Alchemy (₹5,499)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <input type="date" id="wa_date" required>
+            <select id="wa_time" required>
+              <option value="" disabled selected>Preferred time</option>
+              <option>11:00 AM</option>
+              <option>1:00 PM</option>
+              <option>3:00 PM</option>
+              <option>5:00 PM</option>
+              <option>7:00 PM</option>
+            </select>
+          </div>
+          <button type="submit" class="btn-whatsapp-book">
+            <i class="fab fa-whatsapp fa-lg"></i> Proceed on WhatsApp
+          </button>
+          <div class="wa-note">
+            <i class="fas fa-gem"></i> Premium concierge will confirm within 30 minutes.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-col">
+        <h4>Anantaa Salon</h4>
+        <p>#21, Lavelle Road, Bengaluru - 560001<br />India</p>
+        <p>📞 +91 98765 43210</p>
+        <p>✉️ royale@anantaasalon.in</p>
+      </div>
+      <div class="footer-col">
+        <h4>Hours of Opulence</h4>
+        <p>Mon–Sat: 10am – 8pm<br>Sunday: 11am – 5pm (Bridal only)<br>Private events upon request</p>
+      </div>
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="copyright">
+      &copy; 2026 Anantaa Salon — Dark Luxe & Indian Heritage.
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/6352248588?text=Hello%20Anantaa%2C%20I%20want%20to%20book%20a%20premium%20appointment" target="_blank" class="whatsapp-float">
+  <i class="fab fa-whatsapp"></i> Chat with Royal Concierge
+</a>
+
+<script>
+  (function() {
+    const SALON_WHATSAPP = "6352248588";
+    const form = document.getElementById('whatsappBookingForm');
+    const dateInput = document.getElementById('wa_date');
+    if (dateInput) {
+      const today = new Date().toISOString().split('T')[0];
+      dateInput.setAttribute('min', today);
+    }
+    
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+      const name = document.getElementById('wa_name').value.trim();
+      const phone = document.getElementById('wa_phone').value.trim();
+      const service = document.getElementById('wa_service').value;
+      const date = document.getElementById('wa_date').value;
+      const time = document.getElementById('wa_time').value;
+      
+      if (!name || !phone || !service || !date || !time) {
+        alert("Please complete all fields to continue with WhatsApp booking.");
+        return;
+      }
+      const cleanPhone = phone.replace(/\D/g, '');
+      if (cleanPhone.length < 10) {
+        alert("Enter a valid 10-digit mobile number for WhatsApp.");
+        return;
+      }
+      const formattedDate = new Date(date).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' });
+      const message = `✨ *Anantaa Luxe Appointment* ✨%0A%0A*Name:* ${encodeURIComponent(name)}%0A*Service:* ${encodeURIComponent(service)}%0A*Date:* ${encodeURIComponent(formattedDate)}%0A*Time:* ${encodeURIComponent(time)}%0A*Customer Mobile:* ${encodeURIComponent(phone)}%0A%0APlease confirm my premium booking.`;
+      const whatsappUrl = `https://wa.me/${SALON_WHATSAPP}?text=${message}`;
+      window.open(whatsappUrl, '_blank');
+      alert("Redirecting to WhatsApp. Send the pre-filled request to secure your royal slot.");
+    });
+  })();
+</script>
+</body>
+</html>
